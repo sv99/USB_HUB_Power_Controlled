@@ -1,0 +1,27 @@
+Designator,Part #,MPN,Package,Library,Stock,isBuyComponent,Restriction,Source
+"C1,C2,C4,C6,C7,C12,C13,C14,C16,C17,C18,C19",C282731,TCC0805X7R104K101FT,0805,Extended,2364,1,,https://jlcpcb.com/partdetail/C282731
+"C3,C5,C15",C15850,CL21A106KAYNNNE,0805,Basic,5263722,1,,https://jlcpcb.com/partdetail/C15850
+"C8,C9",C445075,UWT1A221MCL1GS,"SMD,D6.3xL7.7mm",Extended,2702,1,,https://jlcpcb.com/partdetail/C445075
+C11,C48971022,RVE50V10M6X5,"SMD,D6.3xL5.4mm",Extended,63188,1,,https://jlcpcb.com/partdetail/C48971022
+"LED1,LED2",C2297,KT-0805G,0805,Basic,3403197,1,,https://jlcpcb.com/partdetail/C2297
+LED3,C2293,KT-0805B,0805,Extended,12679,1,,https://jlcpcb.com/partdetail/C2293
+Q1,C20917,AO3400A,SOT-23,Basic,1388307,1,,https://jlcpcb.com/partdetail/C20917
+"R1,R7,R8,R10,R11,R12,R13,R14,R16",C17414,0805W8F1002T5E,0805,Basic,37911745,1,,https://jlcpcb.com/partdetail/C17414
+R2,C17407,0805W8F1003T5E (SMTonly),0805,Extended,0,0,This product is no longer manufactured.,https://jlcpcb.com/partdetail/C17407
+R3,C17530,0805W8F2701T5E,0805,Basic,1480336,1,,https://jlcpcb.com/partdetail/C17530
+R4,C414600,4D02WGF1002TCE,0402x4,Extended,5805,1,,https://jlcpcb.com/partdetail/C414600
+R15,C17633,0805W8F3302T5E,0805,Basic,514722,1,,https://jlcpcb.com/partdetail/C17633
+"R17,R18,R19",C17520,0805W8F2201T5E,0805,Basic,2268326,1,,https://jlcpcb.com/partdetail/C17520
+U1,C9359,FE1.1S-BSOP28BCN,SSOP-28-150mil,Extended,16567,0,This product is no longer manufacture,https://jlcpcb.com/partdetail/C9359
+"U2,U3",C265129,TPS2061CDBVR,SOT-23-5,Extended,11210,1,,https://jlcpcb.com/partdetail/C265129
+U4,C89652,MF-NSMF035-2,1206,Extended,4365,1,,https://jlcpcb.com/partdetail/C89652
+U5,C3235557,TPS2116DRLR,SOT-583,Extended,32213,1,,https://jlcpcb.com/partdetail/C3235557
+U6,C111292,CH552G,SOP-16,Extended,11198,1,,https://jlcpcb.com/partdetail/C111292
+"U7,U8",C11355,FSUSB42MUX,MSOP-10,Extended,23923,1,,https://jlcpcb.com/partdetail/C11355
+X1,C19674282,0132M4-12.000F16DTNJL,SMD3225-4P,Extended,3407,1,,https://jlcpcb.com/partdetail/C19674282
+CN1,C39440,912-121A1014D10100,Plugin,Extended,139,1,,https://jlcpcb.com/partdetail/C39440
+CN2,C39440,912-121A1014D10100,Plugin,Extended,139,1,,https://jlcpcb.com/partdetail/C39440
+J2,C474881,KF301-5.0-2P,"Plugin,P=5mm",Extended,136222,1,,https://jlcpcb.com/partdetail/C474881
+R2,C149504,0805W8F1003T5E,0805,Basic,2937116,1,,https://jlcpcb.com/partdetail/C149504
+U1,C6706491,FE1.1S-BSOP28BPTR,SSOP-28-150mil,Extended,0,0,This product is no longer manufactured.,https://jlcpcb.com/partdetail/C6706491
+U1,C2832700,FE1.1s,SSOP-28,Extended,0,1,,https://jlcpcb.com/partdetail/C2832700
