@@ -5,7 +5,30 @@ HID interface: no need to install any driver to make it works.
 Python control: you can use HID lib to control the board.
 Simple HID program: Attached a simple HID program to help you test connection.
 
-## 🚀 Features
+## Hardware revisions
+
+| Board | Design files | Assembly notes |
+| --- | --- | --- |
+| Original boards | [TypeA](PCB/TypeA/) · [TypeC](PCB/TypeC/) | The original USB-C layout also has a reviewed [BOM](PCB/TypeC/BOM_USB-C_review.csv) and [CPL](PCB/TypeC/CPL_USB-C_review.csv). |
+| USB-C v1.1 | [Restored EasyEDA project](PCB/TypeC/v1.1/) | The schematic, PCB, Gerber archive and placement files are in one folder. |
+| USB-C v1.2 | [EasyEDA](PCB/TypeC/v1.2/) · [KiCad 10](PCB/TypeC/v1.2/KiCad/) | Single-sided component placement. The KiCad layout differs from the EasyEDA layout. Export fresh Gerbers from KiCad when using its BOM and CPL. |
+| Hub2P v1.3 | [Build notes](PCB/Hub2P/v1.3/) · [KiCad 10](PCB/Hub2P/v1.3/KiCad/) · [JLCPCB files](PCB/Hub2P/v1.3/jlcpcb/) | Two USB-A outputs, a soldered upstream cable and an optional external 5 V supply. Solder the connectors and cable by hand. |
+
+Keep each KiCad project together with its local libraries. The firmware source and compiled image are in [main.c](main.c) and [main.hex](main.hex).
+
+### Hub2P v1.3 prototype
+
+Each port switches power and data together. With the existing firmware, `0x01` toggles CN1, `0x02` toggles CN2 and `0x00` turns both off. Command `0x03` drives an unused pin. The CH552G firmware has yet to be tested on this board.
+
+![Hub2P v1.3 component layout](PCB/Hub2P/v1.3/PCB_v1.3.png)
+
+### Original boards
+
+| Original board layout | Original USB-C board |
+| --- | --- |
+| ![Original PCB](img/PCB_PCB_Usb-hub-power-control_2024-12-14.png) | ![USB-C board](img/USB-C.PNG) |
+
+## 🚀 Features of the original three-port hub
  - **Tested with three devices**: my mouse receiver, USB UART PLX2302, Pickit 2
  ![tested](https://github.com/AnhGeek/USB_HUB_Power_Controlled/blob/main/img/tested.PNG)
  - **[How to write data to an ENDPOINT](https://github.com/AnhGeek/USB_Relay_HID/tree/main#-how-to-use)**: instruction how to write a new value to an ENDPOINT. You can control USB port with a data written to ENDPOINT0
@@ -27,11 +50,9 @@ Simple HID program: Attached a simple HID program to help you test connection.
      - Schematic: [micro USB](https://github.com/AnhGeek/USB_HUB_Power_Controlled/blob/main/PCB/TypeA/Schematic_Usb-hub-power-control_2024-12-14.pdf), [type C](https://github.com/AnhGeek/USB_HUB_Power_Controlled/blob/main/PCB/TypeC/Schematic_Usb-hub-power-control-USB-C_2024-12-15.pdf)
        ![sche](https://github.com/AnhGeek/USB_HUB_Power_Controlled/blob/main/img/Schematic_Usb-hub-power-control_2024-12-14.png)
      - PCB: very small, I designed it to match the dimensions of the Raspberry Pi Zero.
-       ![PCB](https://github.com/AnhGeek/USB_HUB_Power_Controlled/blob/main/img/PCB_PCB_Usb-hub-power-control_2024-12-14.png)
      - 3D picture:
        ![3d-image](https://github.com/AnhGeek/USB_HUB_Power_Controlled/blob/main/img/3D_Usb-hub-power-control_2024-12-14.png)
      - **New USB-C version**: I haven't tested this version, you might be the first victim of my design, consider to use it!!!!
-       ![typeC](https://github.com/AnhGeek/USB_HUB_Power_Controlled/blob/main/img/USB-C.PNG)
 - **[SimpleHIDWrite3](https://github.com/AnhGeek/USB_Relay_HID/tree/main/SimpleHIDWrite3)**: an simple HID program to write directly data to an endpoint
 - **Makefile**: run this makefile via **"make all** to rebuild entirely project
 
