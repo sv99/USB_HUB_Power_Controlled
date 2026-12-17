@@ -20,7 +20,9 @@ Keep each KiCad project together with its local libraries. The firmware source a
 
 Each port switches power and data together. With the existing firmware, `0x01` toggles CN1, `0x02` toggles CN2 and `0x00` turns both off. Command `0x03` drives an unused pin. The CH552G firmware has yet to be tested on this board.
 
-![Hub2P v1.3 component layout](PCB/Hub2P/v1.3/PCB_v1.3.png)
+![Hub2P v1.3 3D view](PCB/Hub2P/v1.3/3D_v1.3.png)
+
+[Hub2P v1.3 component layout](PCB/Hub2P/v1.3/PCB_v1.3.png)
 
 ### Original boards
 
